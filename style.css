@@ -1,0 +1,189 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f0fdf4;
+    /* hijau muda */
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 900px;
+    margin: 20px auto;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    border-top: 6px solid #16a34a;
+    /* hijau tua */
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+header img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #22c55e;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 26px;
+    color: #166534;
+    /* hijau gelap */
+}
+
+header p {
+    margin: 4px 0;
+    color: #4b5563;
+}
+
+section {
+    margin-top: 20px;
+}
+
+h2 {
+    border-bottom: 2px solid #bbf7d0;
+    padding-bottom: 6px;
+    color: #15803d;
+}
+
+ul {
+    padding-left: 18px;
+}
+
+.contact p {
+    margin: 4px 0;
+}
+
+.social a {
+    margin-right: 10px;
+    text-decoration: none;
+    color: #16a34a;
+    font-weight: bold;
+}
+
+.social a:hover {
+    text-decoration: underline;
+    color: #065f46;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #4b5563;
+    border-top: 1px solid #e5e7eb;
+    padding-top: 10px;
+}
+
+a {
+    color: #16a34a;
+    text-decoration: none;
+}
+
+.social a {
+    display: inline-block;
+    margin-right: 12px;
+    margin-bottom: 8px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    background: #f0fdf4;
+    color: #16a34a;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social a i {
+    margin-right: 6px;
+}
+
+.social a:hover i {
+    color: #fff;
+}
+
+.social {
+    margin-top: 15px;
+}
+
+.social a {
+    display: inline-block;
+    margin: 5px;
+    transition: transform 0.3s;
+}
+
+.social a img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.social a:hover {
+    transform: scale(1.1);
+}
+
+.social {
+    margin-top: 15px;
+}
+
+.social a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    margin: 5px;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 18px;
+    text-decoration: none;
+    transition: transform 0.3s;
+}
+
+.social a:hover {
+    transform: scale(1.1);
+}
+
+/* Warna khas tiap platform */
+.social a.facebook {
+    background: #1877f2;
+}
+
+.social a.instagram {
+    background: radial-gradient(circle at 30% 30%, #feda75, #d62976, #962fbf, #4f5bd5);
+}
+
+.social a.linkedin {
+    background: #0a66c2;
+}
+
+.social a.whatsapp {
+    background: #25d366;
+}
+
+.social a.youtube {
+    background: #ff0000;
+}
+
+.social a img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.social a {
+    margin: 5px;
+    display: inline-block;
+    transition: transform 0.2s;
+}
+
+.social a:hover {
+    transform: scale(1.1);
+}
